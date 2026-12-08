@@ -14,6 +14,20 @@
             "addLabels": [
                 "base-image"
             ]
+        },
+        {
+            "matchManagers": [
+                "dockerfile"
+            ],
+            "matchDatasources": [
+                "docker"
+            ],
+            "matchFileNames": [
+                "Dockerfile"
+            ],
+            "groupName": "Trino base images",
+            "groupSlug": "trino-base-images",
+            "separateMajorMinor": false
         }
     ]
 }
