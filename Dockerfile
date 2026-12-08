@@ -54,7 +54,7 @@ RUN mkdir ${to_delete} \
     && rm -rf ${to_delete}
 ###########################
 
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1796086884 AS packages
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1796198050 AS packages
 
 RUN \
     set -xeuo pipefail && \
