@@ -3,7 +3,7 @@ ARG PROMETHEUS_VERSION=1.7.0
 ARG TRINO_VERSION=484
 ARG WORK_DIR="/tmp"
 
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796160797 AS downloader
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796881798 AS downloader
 
 ARG TARGETARCH
 ARG PROMETHEUS_VERSION
@@ -54,7 +54,7 @@ RUN mkdir ${to_delete} \
     && rm -rf ${to_delete}
 ###########################
 
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1796198050 AS packages
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1797238858 AS packages
 
 RUN \
     set -xeuo pipefail && \
@@ -74,7 +74,7 @@ RUN \
 
 
 # Final container image:
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796160797 AS final
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796881798 AS final
 
 ARG JDK_VERSION
 ARG PROMETHEUS_VERSION
